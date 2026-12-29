@@ -1,0 +1,3 @@
+file	public address	date	sha256	note
+onet27/Task Statements.txt	https://www.onetcenter.org/dl_files/database/db_27_0_text/Task%20Statements.txt	2026-12-29	2f64d2f0cd978d23afc7ab265debd76d334b6b75feec83d78434e30d4fac9678	O*NET 27.0 (August 2022), 2.8 MB, fetched with the census project fetch tool (curl identity)
+onet27/Task Ratings.txt	https://www.onetcenter.org/dl_files/database/db_27_0_text/Task%20Ratings.txt	not fetched		11.2 MB, above the 5 MB limit of this build; tests use a made-up copy with the same header

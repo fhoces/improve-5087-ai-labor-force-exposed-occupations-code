@@ -1,0 +1,26 @@
+choice	value	place
+embed_model	BERT for Patents (Google); exact file not printed (pages 4, 8-9)	C1, pages 4 and 8-9
+task_pooling	mean	C2, page 9 step 3
+threshold	0.8	C3, page 10
+max_matches	200	C4, page 10
+cap_stage	after_any_ai	C5, pages 7 and 23
+aipd_flag_prefix	predict50_	C6, page 7
+patent_year	grant	C7, page 7
+patent_types	all	C8, page 7
+drop_withdrawn	True	C8
+task_unit	text	C9, page 7
+importance_scale	IM	C10, page 11
+keep_suppressed	True	C10
+census_agg	mean	C13, footnote 10
+cutoff_level	occ1990dd	C14, page 21
+cutoff_weighted	False	C15, page 21 and Table 4 note
+sd_ddof	1	C16
+highly_rule	z>=1	C17, page 21 and Table 4 note
+weeks_source	WKSWORK2	C18, page 21
+age_min	18	C19, page 21
+age_max	65	C19, page 21
+drop_institutional_gq	False	C19
+acs_occ	OCC1990	C20, footnote 10
+denominator	scored	C21, page 21
+year_start	1976	C22, page 12
+year_end	2019	C22, page 21

@@ -1,0 +1,41 @@
+PASS	T0a unique O*NET 27.0 task statements vs 'almost 18,000' (page 7)	ours 17992, printed almost 18000
+PASS	T0b share of tasks last updated 2018 or earlier vs '50 percent' (page 6)	ours 0.4967, printed 0.50
+PASS	T1 hand case: share	ours 0.440129449838, by hand 0.440129449838 (= 20400/46350)
+PASS	T1 hand case: mean and sd	ours 316.666667/275.378527, by hand 316.666667/275.378527
+PASS	T2 chain = independent reference, all nine rows: share, mean and SD (made-up inputs)	largest gap 1.75e-16
+PASS	T2 main row present and in (0, 1)	made-up value 0.053788 (no meaning)
+PASS	T3 switch cap_stage=before runs and moves the table	largest change 0.0972 (made-up data)
+PASS	T3 switch cap_stage=after_category runs and moves the table	largest change 1.1063 (made-up data)
+PASS	T3 switch patent_year=application runs and moves the table	largest change 0.2587 (made-up data)
+PASS	T3 switch patent_types=utility runs and moves the table	largest change 0.1576 (made-up data)
+PASS	T3 switch task_unit=task_id runs and moves the table	largest change 1.0000 (made-up data)
+PASS	T3 switch keep_suppressed=False runs and moves the table	largest change 0.0757 (made-up data)
+PASS	T3 switch cutoff_level=onet runs and moves the table	largest change 0.6150 (made-up data)
+PASS	T3 switch cutoff_weighted=True runs and moves the table	largest change 0.1615 (made-up data)
+PASS	T3 switch sd_ddof=0 runs and moves the table	largest change 0.0253 (made-up data)
+PASS	T3 switch highly_rule=1<=z<2 runs and moves the table	largest change 0.1295 (made-up data)
+PASS	T3 switch drop_institutional_gq=True runs and moves the table	largest change 0.0013 (made-up data)
+PASS	T3 switch denominator=all runs and moves the table	largest change 0.0223 (made-up data)
+PASS	T3 switch threshold=0.75 runs and moves the table	largest change 0.1179 (made-up data)
+PASS	T4 stop on missing input file	STOP: input missing: onet/Task Statements.txt (expected under no-such-folder/)
+PASS	T4 stop on WKSWORK1 asked on a 2019 file	STOP: ACS file lacks ['WKSWORK1'] (the 2019 ACS has WKSWORK2 only, not WKSWORK1)
+PASS	T4 stop on a missing AIPD category column	STOP: aipd/ai_model_predictions.csv lacks column(s) ['predict50_planning'] (names set in code/settings.py: COL
+PASS	T4 stop on a missing AIPD id column	STOP: aipd/ai_model_predictions.csv lacks column(s) ['doc_id'] (names set in code/settings.py: COLS aipd_id, a
+PASS	T4 stop on a missing O*NET crosswalk column	STOP: crosswalks/onet_occ1990dd.csv lacks column(s) ['onetsoccode'] (names set in code/settings.py: COLS onet_
+PASS	T4 stop on a missing occ1990 crosswalk column	STOP: crosswalks/occ1990_occ1990dd.csv lacks column(s) ['occ1990dd'] (names set in code/settings.py: COLS occ_
+PASS	T4 stop without an embedder	STOP: no --embedder given. The chain needs an embedding function (file.py:function); it ca
+PASS	T5 match rule on 0.15	[(0.15, True), (0.1449, False), (0.155, False), (0.1451, True), (0.156, False)]
+PASS	P1 wrong filter: ages 16 to 64: T2 fails as it must	gap to reference 0.0021; main share moved
+PASS	P2 wrong weight: person weight only: T2 fails as it must	gap to reference 0.0052; main share moved
+PASS	P3 wrong merge key: OCC1990 used as occ1990dd: T2 fails as it must	gap to reference 0.5321; main share moved
+PASS	P4 wrong aggregation: sum over O*NET occupations: T2 fails as it must	gap to reference 1.8493; main share unchanged, caught by mean or SD
+PASS	P5 no per-year scaling: T2 fails as it must	gap to reference 88.6419; main share unchanged, caught by mean or SD
+PASS	P6 200 cap ignored: T2 fails as it must	gap to reference 1.1063; main share unchanged, caught by mean or SD
+PASS	P7 threshold 0.75: T2 fails as it must	gap to reference 0.1179; main share unchanged, caught by mean or SD
+PASS	P8 wrong category: any AI patent: T2 fails as it must	gap to reference 0.5428; main share unchanged, caught by mean or SD
+PASS	P9 cumulative to 2020: T2 fails as it must	gap to reference 0.0361; main share unchanged, caught by mean or SD
+PASS	P10 importance ignored: T2 fails as it must	gap to reference 0.7462; main share unchanged, caught by mean or SD
+PASS	P11 wrong merge key: AIPD doc_id not normalised: T2 fails as it must	gap to reference 0.4417; main share unchanged, caught by mean or SD
+PASS	P12 wrong filter: relevance scale RT read as importance: T2 fails as it must	gap to reference 18.9144; main share unchanged, caught by mean or SD
+PASS	P13 wrong aggregation: one pooled total in place of each year's: T2 fails as it must	gap to reference 0.9815; main share unchanged, caught by mean or SD
+SUMMARY	40 of 40 checks pass; planted errors caught 13 of 13
